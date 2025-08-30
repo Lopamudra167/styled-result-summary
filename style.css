@@ -1,0 +1,205 @@
+body{
+    background-color: rgb(241, 242, 242);
+    font-family: sans-serif;
+    margin: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+
+}
+.wrapper {
+  flex: 1;                      
+  display: flex;                
+  justify-content: center;     
+  align-items: center;         
+}
+.main{ 
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 20px 20px 20px rgba(0,0,0,0.2);
+    width: 50%;
+    height: 85%; 
+
+   
+}
+.Result{
+    flex: 1; 
+    background: linear-gradient(to bottom, #7052ef, #1411a0);
+   padding: 2rem;
+   color: white;
+   text-align: center;
+
+}
+.title{
+    margin-bottom: 18px;
+    opacity: 0.8;
+    font-size: 18px;
+}
+.score-circle{
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    margin: 0 auto 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom , #1e1bd3 ,#7052e7);
+}
+.score{
+    font-size: 92px;
+    font-weight: bold;
+}
+.out-of{
+    font-size: 34px;
+    opacity: 0.6;
+}
+.remark{
+  font-size: 34px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.conclusion{
+    font-size:18px;
+    line-height: 1.4;
+    opacity: 0.6;
+}
+.Summary{
+    flex: 1;
+    background-color: white;
+    padding: 2rem;
+}
+.Summary h3{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #575555;
+}
+.scores{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+.scores > div{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.scores > div > span:last-child {
+  color: black;
+}
+
+.reaction{
+    color: rgb(236, 81, 78);
+    background-color: rgb(236, 81, 78,0.1);
+    
+}
+.memory{
+    color: rgb(236, 174, 60); 
+    background-color: rgb(236, 174, 60,0.1);
+}
+.verbal{
+    color: rgb(85, 235, 207);
+    background-color: rgb(63,177,107,0.1);
+}
+.visual{
+    color: rgb(128, 74, 216);
+    background-color: rgb(128,74,216,0.1);
+}
+.btn{
+    background-color: rgb(46, 43, 233); 
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1.3rem;
+  width: 300px;
+  transition: background-color 0.3s ease;
+  margin-top: 32px;
+}
+.btn:hover{
+     background-color: rgb(28, 26, 138);
+}
+.btn:focus{
+    outline: none;
+     
+}
+.footer {
+  text-align: center;
+  padding: 1rem;
+  color: #555;
+
+}
+@media (max-width: 600px) {
+  .main {
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .score-circle {
+    width: 180px;
+    height: 180px;
+  }
+}
+ /* .main{
+    
+    text-align: center;
+    display: flex;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.4) ;
+}
+.rounded{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    margin-left: 25%;
+    background-color: rgb(28, 26, 138);
+}
+.one{
+    background:linear-gradient(to bottom, rgb(55, 101, 139),rgb(28, 26, 138));
+    border-radius: 10px;
+    width: 50%;
+    color: beige;
+}
+.two{
+    width: 50%;
+}
+.btn{
+    width: 40%;
+    height:35px;
+    border-radius: 20px;
+    background-color: rgb(15, 14, 14);
+    color: aliceblue;
+    cursor: pointer;
+    border: none;
+}
+.btn:hover{
+    background-color:rgb(28, 26, 138) ;
+    
+}
+.btn:focus {
+    outline: none; /* remove default outline */
+  /* }
+  .attribution{
+    margin-left: 48%;
+  }
+  @media (max-width: 373px) {
+    .main{
+        width: 300px;
+        flex-direction: column;
+    }
+  }  */
